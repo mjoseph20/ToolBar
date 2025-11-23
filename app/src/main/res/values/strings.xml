@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Toolbar</string>
+    <string name="edit_text_hint">Please enter your name</string>
+    <string name="button_text">Next</string>
+    <string name="menu_item_1">Item 1</string>
+    <string name="menu_item_2">Item 2</string>
+    <string name="menu_subitem_1">Subitem 1</string>
+    <string name="menu_subitem_2">Subitem 2</string>
+    <string name="menu_item_3">Item 3</string>
+    <string name="back">Back</string>
+</resources>
